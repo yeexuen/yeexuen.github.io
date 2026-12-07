@@ -1,0 +1,900 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#357657" />
+    <meta
+      name="description"
+      content="Questland Little Harvest 完整中文玩法：开拓岛屿、种菜、养动物、升级、钓鱼养鱼和仙女愿望。"
+    />
+    <title>Questland Little Harvest · 完整玩法说明</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family:
+          ui-sans-serif,
+          system-ui,
+          -apple-system,
+          "PingFang SC",
+          "Microsoft YaHei",
+          sans-serif;
+        color: #304638;
+        background: #f6f5eb;
+        line-height: 1.85;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+      }
+      a {
+        color: #236344;
+        text-underline-offset: 4px;
+      }
+      a:focus-visible {
+        outline: 3px solid #d7963c;
+        outline-offset: 4px;
+      }
+      header {
+        background: #357657;
+        color: #fff9df;
+        padding: 48px max(24px, calc((100vw - 900px) / 2)) 38px;
+        border-bottom: 8px solid #edba59;
+      }
+      .brand {
+        font-weight: 900;
+        letter-spacing: 0.16em;
+        font-size: 13px;
+        color: #e5edaa;
+      }
+      h1 {
+        font-size: clamp(30px, 6vw, 48px);
+        line-height: 1.3;
+        margin: 14px 0;
+        letter-spacing: -0.03em;
+      }
+      header p {
+        max-width: 680px;
+        margin: 14px 0 24px;
+        color: #e8f0de;
+      }
+      .play {
+        display: inline-flex;
+        align-items: center;
+        gap: 24px;
+        padding: 11px 22px;
+        border-radius: 100px;
+        font-weight: 800;
+        text-decoration: none;
+        background: #f6ce6c;
+        color: #324533;
+      }
+      main {
+        max-width: 948px;
+        margin: auto;
+        padding: 24px;
+      }
+      .contents {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 20px;
+        padding: 12px 0 24px;
+        font-size: 14px;
+      }
+      section {
+        background: #fffef8;
+        padding: 26px 30px;
+        border-radius: 22px;
+        border: 1px solid #e0e5d6;
+        margin: 0 0 22px;
+        scroll-margin-top: 20px;
+      }
+      h2 {
+        font-size: 23px;
+        line-height: 1.5;
+        margin: 0 0 14px;
+        color: #315d40;
+      }
+      h3 {
+        font-size: 17px;
+        margin: 24px 0 8px;
+      }
+      p {
+        margin: 10px 0;
+      }
+      li {
+        margin: 9px 0;
+      }
+      ol,
+      ul {
+        padding-left: 24px;
+      }
+      .number {
+        color: #8a6634;
+        font-size: 12px;
+        letter-spacing: 0.12em;
+        font-weight: 800;
+        display: block;
+        margin-bottom: 5px;
+      }
+      .note {
+        background: #eff3df;
+        border-left: 4px solid #87a34d;
+        padding: 14px 18px;
+        border-radius: 0 12px 12px 0;
+        margin: 18px 0;
+      }
+      .flow {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        margin: 20px 0;
+      }
+      .flow div {
+        background: #f4e6bd;
+        padding: 15px;
+        border-radius: 15px;
+      }
+      .flow div:nth-child(2) {
+        background: #dceab6;
+      }
+      .flow div:nth-child(3) {
+        background: #f4d6c1;
+      }
+      .flow div:nth-child(4) {
+        background: #cce9e8;
+      }
+      .flow strong,
+      .flow small {
+        display: block;
+      }
+      .flow small {
+        line-height: 1.65;
+        margin-top: 6px;
+      }
+      .table-wrap {
+        overflow-x: auto;
+        margin: 12px 0;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        min-width: 460px;
+        font-size: 14px;
+        line-height: 1.65;
+      }
+      th,
+      td {
+        padding: 12px 13px;
+        text-align: left;
+        border-bottom: 1px solid #e5e8db;
+        vertical-align: top;
+      }
+      th {
+        background: #edf1df;
+        color: #416247;
+      }
+      td:first-child {
+        font-weight: 750;
+        white-space: nowrap;
+      }
+      caption {
+        text-align: left;
+        font-weight: 750;
+        margin-bottom: 10px;
+      }
+      details {
+        margin-top: 16px;
+      }
+      summary {
+        cursor: pointer;
+        font-weight: 750;
+        padding: 10px 0;
+        color: #436d42;
+      }
+      .subtle {
+        color: #657466;
+        font-size: 14px;
+      }
+      footer {
+        text-align: center;
+        padding: 14px 24px 50px;
+        color: #687464;
+        font-size: 13px;
+      }
+      @media (max-width: 600px) {
+        header {
+          padding: 34px 23px 30px;
+        }
+        main {
+          padding: 20px 14px;
+        }
+        section {
+          padding: 22px 19px;
+          border-radius: 18px;
+        }
+        .flow {
+          grid-template-columns: 1fr 1fr;
+        }
+        h2 {
+          font-size: 21px;
+        }
+        .contents {
+          gap: 7px 15px;
+        }
+      }
+      @media print {
+        header {
+          background: white;
+          color: #304638;
+          border-bottom: 2px solid #357657;
+          padding: 0 0 15px;
+        }
+        header p,
+        .brand {
+          color: #304638;
+        }
+        .play,
+        .contents {
+          display: none;
+        }
+        main {
+          padding: 20px 0;
+        }
+        section {
+          border: 0;
+          padding: 0;
+        }
+        .table-wrap {
+          overflow: visible;
+        }
+        table {
+          min-width: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="brand">Questland Little Harvest / PLAYER HANDBOOK</div>
+      <h1>从一间小屋，<br />慢慢长成你的群岛。</h1>
+      <p>
+        种菜、收获、摆摊赚钱，再用金币扩大生活空间。桥与新岛会随着你的进度出现；越过最后一座桥，还能钓鱼、养鱼、认识仙女
+        Lumi。
+      </p>
+      <a class="play" href="/"
+        >开始玩 Questland Little Harvest <span aria-hidden="true">↗</span></a
+      >
+    </header>
+    <main>
+      <nav class="contents" aria-label="玩法目录">
+        <a href="#start">新手起步</a><a href="#map">地图与操作</a
+        ><a href="#grow">日常经营</a><a href="#levels">升级表</a
+        ><a href="#market">卖东西</a><a href="#pond">钓鱼养鱼</a
+        ><a href="#fairy">仙女愿望</a><a href="#missions">任务</a
+        ><a href="#save">存档与演示</a>
+      </nav>
+      <section id="start">
+        <span class="number">01 / FIRST STEPS</span>
+        <h2>新玩家，跟着底部任务一步步来</h2>
+        <ol>
+          <li>
+            领取欢迎任务 <strong>Put down your roots</strong>，让主岛长出树木。
+          </li>
+          <li>
+            免费建好
+            <strong>Cottage Lv.1</strong>，领取一次性的欢迎礼物：<strong
+              >30 金币</strong
+            >。
+          </li>
+          <li>
+            完成 <strong>Rimba Tea</strong> 小问答，再按 Claim 领取
+            <strong>10 金币</strong>。答案是 <strong>Pandan leaves</strong>。
+          </li>
+          <li>
+            花 <strong>10 金币</strong> 建 Garden
+            Lv.1。菜园岛、连接木桥、通路和主岛的 Market 摊位一起开放。
+          </li>
+          <li>
+            打开 Garden，点泥土格，选择番茄、玉米、马铃薯或洋葱。等
+            <strong>15 秒</strong>后收获，获得
+            <strong>2 个所选作物</strong>。之后每一株通常需要 5 分钟。
+          </li>
+          <li>
+            到 <strong>Market</strong> 卖掉收获，收入
+            <strong>6 金币</strong>。按这条路线走，此时共有 36 金币。
+          </li>
+          <li>
+            花 <strong>25 金币</strong> 建 Farm
+            Lv.1，牧场岛与木桥出现，开始养鸡收蛋。新手教学完成，可以自由经营。
+          </li>
+        </ol>
+        <div class="note">
+          核心循环：<strong
+            >种植／等待产出 → 手动收集 → 到 Market 卖出 → 完成任务 → 升级 →
+            开拓新岛。</strong
+          >收获进背包，不会自动变成金币。
+        </div>
+      </section>
+      <section id="map">
+        <span class="number">02 / YOUR ISLANDS</span>
+        <h2>有桥、有路，才有新目的地</h2>
+        <div class="flow">
+          <div>
+            <strong>① Home</strong><small>先从主岛与 Cottage 开始。</small>
+          </div>
+          <div>
+            <strong>② Garden</strong
+            ><small>建成 Garden 后出现，木牌写 GARDEN。</small>
+          </div>
+          <div>
+            <strong>③ Farm</strong
+            ><small>建成 Farm 后出现，木牌写 FARM。</small>
+          </div>
+          <div>
+            <strong>④ Moonwater</strong
+            ><small>四项建筑达 Lv.3 后，用拓展点开桥。</small>
+          </div>
+        </div>
+        <p>
+          未开发的整片岛、木桥与通往它的路都先隐藏。Garden 是种菜的地方；Farm
+          是养鸡、牛和羊的地方。新手建成 Garden 后，只有去 Garden
+          的桥，不会提前显示 Farm 或鱼塘岛。
+        </p>
+        <ul>
+          <li>
+            <strong>移动地图：</strong
+            >拖动画面平移；手机双指缩放，电脑用滚轮或右侧
+            +／−。指南针按钮回到当前区域。
+          </li>
+          <li>
+            <strong>选择区域：</strong>点右侧指南针下面的 Map 图标看全图，再点想去的岛，镜头会平滑拉近。
+            到达后再点建筑或木牌就能打开操作。未开发的地方可从任务或右侧 Growth guide 书本图标查看建造条件。
+          </li>
+          <li>
+            <strong>打开操作：</strong>点建筑、木牌，或上方建筑按钮。底部有
+            Island、Missions、Market；右上角有声音和设置，Demo 在设置里面。
+          </li>
+          <li>
+            <strong>升级动画：</strong>成功升级会自动关掉面板，镜头拉近施工位置。
+            锤子和锯子施工后，新房子、菜地和动物会弹出来；点 Skip／Done 可跳过，减少动态模式会直接显示结果。
+            鸡会在围栏里走动、啄食，再走回来。
+          </li>
+          <li>
+            <strong>小人 Dudu：</strong>从家里出门，只沿开放的路和桥闲逛，去
+            Market、鸡舍、牛区、菜园和鱼塘。点他会挥手；收集、出售仍由你操作。
+          </li>
+          <li>
+            <strong>日夜：</strong>跟着设备的当地时间，早上 6:00 到晚上 7:00
+            为白天，其余为夜晚。游戏加速不会改变日夜。
+          </li>
+        </ul>
+        <p class="subtle">
+          主岛预留了以后养宠物的草地。目前猫、狗、兔子领养尚未开放；羊是 Farm
+          Lv.3 起的场景动物，暂时没有羊毛产出。
+        </p>
+      </section>
+      <section id="grow">
+        <span class="number">03 / EVERYDAY LIFE</span>
+        <h2>种菜、养动物、小屋存钱</h2>
+        <h3>Garden · 四种作物</h3>
+        <p>
+          点空泥土格，选择番茄 Tomato、玉米 Corn、马铃薯 Potato 或洋葱
+          Onion。种下后，木牌显示作物图片和名称，泥土下方直接显示倒数。种子免费，每块地成熟后收获
+          2 个所选作物。第一次种植 15 秒，之后每株 5
+          个游戏分钟。点成熟泥土即可逐块收获。成熟作物不会枯萎，收获后才能重种。页面上方的 Upgrade Garden
+          展开升级条件与价格；升级新增空地，原有作物继续生长。原本需要番茄的任务、升级门槛和喂鱼要求仍然保留。
+        </p>
+        <h3>Farm · 收蛋与牛奶</h3>
+        <p>
+          Lv.1 有鸡，Lv.2 加入牛，Lv.3 起有羊。动物不用喂食，会自动生产。打开
+          Farm 按 Collect 把蛋和牛奶收进背包，再去 Market
+          卖。仓库满了会停止增加，收集后继续；下表的速度是<strong
+            >整座 Farm 的总产量</strong
+          >，不是每只动物各产一份。
+        </p>
+        <div
+          class="table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="牧场产量表，可左右滑动"
+        >
+          <table>
+            <thead>
+              <tr>
+                <th>Farm 等级</th>
+                <th>鸡蛋：每枚时间／容量</th>
+                <th>牛奶：每份时间／容量</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Lv.1</td>
+                <td>10 分钟／6 枚</td>
+                <td>未开放</td>
+              </tr>
+              <tr>
+                <td>Lv.2</td>
+                <td>10 分钟／6 枚</td>
+                <td>20 分钟／4 份</td>
+              </tr>
+              <tr>
+                <td>Lv.3</td>
+                <td>8 分钟／12 枚</td>
+                <td>15 分钟／8 份</td>
+              </tr>
+              <tr>
+                <td>Lv.4</td>
+                <td>7 分钟／18 枚</td>
+                <td>12 分钟／12 份</td>
+              </tr>
+              <tr>
+                <td>Lv.5</td>
+                <td>6 分钟／24 枚</td>
+                <td>10 分钟／16 份</td>
+              </tr>
+              <tr>
+                <td>Lv.6</td>
+                <td>5 分钟／32 枚</td>
+                <td>8 分钟／24 份</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>Cottage · 定时领金币</h3>
+        <p>
+          小屋自动储存金币，需要手动领取。Lv.1 每 8 小时存 10 金币，Lv.2 存
+          20，Lv.3 存 40。最多储存 8
+          小时的产量，可以提前领取已经累积的整枚金币。
+        </p>
+      </section>
+      <section id="levels">
+        <span class="number">04 / GROWTH & UNLOCKS</span>
+        <h2>每栋建筑分别升级</h2>
+        <p>
+          目前没有统一的玩家等级。Cottage 和 Market 最高 Lv.3，Garden 和 Farm
+          最高 Lv.6。升级需要同时满足金币和前置条件；按钮旁会列出还缺什么。
+        </p>
+        <div
+          class="table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="小屋升级表，可左右滑动"
+        >
+          <table>
+            <caption>
+              Cottage · 小屋
+            </caption>
+            <thead>
+              <tr>
+                <th>到达等级</th>
+                <th>金币</th>
+                <th>额外条件</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Lv.1</td>
+                <td>免费</td>
+                <td>领取欢迎任务</td>
+              </tr>
+              <tr>
+                <td>Lv.2</td>
+                <td>50</td>
+                <td>Farm Lv.1；完成至少 1 次每日签到</td>
+              </tr>
+              <tr>
+                <td>Lv.3</td>
+                <td>140</td>
+                <td>Farm Lv.2；领取 Grown close to home 收获任务</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div
+          class="table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="菜园升级表，可左右滑动"
+        >
+          <table>
+            <caption>
+              Garden · 菜园
+            </caption>
+            <thead>
+              <tr>
+                <th>到达等级</th>
+                <th>金币／菜地数</th>
+                <th>额外条件</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Lv.1</td>
+                <td>10／2 块</td>
+                <td>Cottage Lv.1；领取 Rimba Tea 问答奖励</td>
+              </tr>
+              <tr>
+                <td>Lv.2</td>
+                <td>60／4 块</td>
+                <td>Cottage Lv.2；领取 Sunny Oats 问答奖励</td>
+              </tr>
+              <tr>
+                <td>Lv.3</td>
+                <td>160／6 块</td>
+                <td>Cottage Lv.3；累计收获 12 个番茄</td>
+              </tr>
+              <tr>
+                <td>Lv.4</td>
+                <td>360／8 块</td>
+                <td>Cottage Lv.3；Farm Lv.3；累计收获 36 个番茄</td>
+              </tr>
+              <tr>
+                <td>Lv.5</td>
+                <td>650／12 块</td>
+                <td>Cottage Lv.3；Farm Lv.4；累计收获 80 个番茄</td>
+              </tr>
+              <tr>
+                <td>Lv.6</td>
+                <td>1100／16 块</td>
+                <td>Cottage Lv.3；Farm Lv.5；累计收获 150 个番茄</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div
+          class="table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="牧场升级表，可左右滑动"
+        >
+          <table>
+            <caption>
+              Farm · 牧场
+            </caption>
+            <thead>
+              <tr>
+                <th>到达等级</th>
+                <th>金币</th>
+                <th>额外条件</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Lv.1</td>
+                <td>25</td>
+                <td>Garden Lv.1；卖出第一份农产品</td>
+              </tr>
+              <tr>
+                <td>Lv.2</td>
+                <td>90</td>
+                <td>Garden Lv.2；累计收集 6 枚蛋</td>
+              </tr>
+              <tr>
+                <td>Lv.3</td>
+                <td>200</td>
+                <td>Garden Lv.3；累计收集 4 份牛奶</td>
+              </tr>
+              <tr>
+                <td>Lv.4</td>
+                <td>450</td>
+                <td>Garden Lv.4；累计收集 12 份牛奶</td>
+              </tr>
+              <tr>
+                <td>Lv.5</td>
+                <td>800</td>
+                <td>Garden Lv.5；累计收集 24 份牛奶</td>
+              </tr>
+              <tr>
+                <td>Lv.6</td>
+                <td>1400</td>
+                <td>Garden Lv.6；累计收集 48 份牛奶</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="subtle">
+          “累计”是整个存档的收获总量。卖掉或交付物品不会倒扣累计进度。高阶成长顺序为
+          Garden Lv.4 → Farm Lv.4 → Garden Lv.5 → Farm Lv.5 → Garden Lv.6 → Farm
+          Lv.6。
+        </p>
+        <h3>Market 与 Moonwater 的解锁</h3>
+        <p>
+          Garden 开放时，Market 以 Lv.1 出现。升 Lv.2 花 75 金币，需要
+          Cottage、Garden、Farm 全部至少 Lv.2；升 Lv.3 花 160
+          金币，需要三者全部至少 Lv.3。两次升级都要求已完成第一次出售。
+        </p>
+        <div class="note">
+          <strong>Cottage + Garden + Farm + Market 全部达到 Lv.3</strong
+          >，即可获得一次拓展资格（1 Expansion Point）。点右侧 Growth guide → See the next island → Build
+          bridge，开放 Moonwater Isle，不再额外扣金币。Garden、Farm 不必等到
+          Lv.6 才能开鱼塘岛。
+        </div>
+      </section>
+      <section id="market">
+        <span class="number">05 / THE LITTLE MARKET</span>
+        <h2>把收获变成金币</h2>
+        <p>
+          Market 可以按种类卖出该类全部库存，也可以 Sell all
+          一次出售所有可卖物品。篮子中每种有库存的商品只摆一张代表图片；下方三列商品的红色圆圈显示准确数量，零库存不显示数字。按钮会显示这次能得到多少金币。留一些番茄给鱼喂食，或留物品完成仙女愿望。
+        </p>
+        <div
+          class="table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="出售价格表，可左右滑动"
+        >
+          <table>
+            <thead>
+              <tr>
+                <th>物品</th>
+                <th>每个售价</th>
+                <th>来源</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>番茄 Tomato／玉米 Corn／马铃薯 Potato／洋葱 Onion</td>
+                <td>3 金币</td>
+                <td>Garden</td>
+              </tr>
+              <tr>
+                <td>鸡蛋 Egg</td>
+                <td>4 金币</td>
+                <td>Farm Lv.1 起</td>
+              </tr>
+              <tr>
+                <td>牛奶 Milk</td>
+                <td>8 金币</td>
+                <td>Farm Lv.2 起</td>
+              </tr>
+              <tr>
+                <td>Sunfin perch</td>
+                <td>10 金币</td>
+                <td>钓鱼／养鱼</td>
+              </tr>
+              <tr>
+                <td>Rosy koi</td>
+                <td>24 金币</td>
+                <td>钓鱼／养鱼</td>
+              </tr>
+              <tr>
+                <td>Moonlight fish</td>
+                <td>60 金币</td>
+                <td>钓鱼／养鱼</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Market
+          升级会改变摊位，并用于解锁拓展；当前版本各级售价相同。金币只用于游戏内经营。
+        </p>
+      </section>
+      <section id="pond">
+        <span class="number">06 / MOONWATER ISLE</span>
+        <h2>钓鱼，也可以把一条养成三条</h2>
+        <h3>钓鱼</h3>
+        <ol>
+          <li>
+            开放 Moonwater 后点 Pond 或鱼塘，按 <strong>Cast</strong> 抛竿。
+          </li>
+          <li>
+            等约 <strong>2.4–5.2 秒</strong>出现 Bite 提示，按
+            <strong>Reel</strong> 收线。
+          </li>
+          <li>
+            咬钩后有
+            <strong>20 秒</strong>收线时间；太早或太晚都会错过。每次收线后约 1.2
+            秒可再抛竿。
+          </li>
+        </ol>
+        <p>
+          可能钓到鱼，也可能钓到旧鞋或罐头。鱼直接进入背包，可以卖出或放入养殖池。垃圾每件可回收
+          2 金币；Recycle 会同时清掉所有旧鞋和罐头。如果 Lumi
+          正要罐头，可以先留下。
+        </p>
+        <details>
+          <summary>查看每次成功收线的鱼获概率</summary>
+          <p>
+            Sunfin perch 43%；Rosy koi 22%；Moonlight fish 7%；旧鞋 14%；罐头
+            14%。每次结果随机，短期内可能重复。
+          </p>
+        </details>
+        <h3>养鱼</h3>
+        <p>
+          有 <strong>3 个独立养殖池</strong>。从背包放入 1
+          条鱼；成熟后手动收集，得到同种鱼 3 条，池子清空，可再次放养。
+        </p>
+        <div
+          class="table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="养鱼时间表，可左右滑动"
+        >
+          <table>
+            <thead>
+              <tr>
+                <th>鱼种</th>
+                <th>成熟时间</th>
+                <th>每池收获</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sunfin perch</td>
+                <td>2 分钟</td>
+                <td>3 条</td>
+              </tr>
+              <tr>
+                <td>Rosy koi</td>
+                <td>4 分钟</td>
+                <td>3 条</td>
+              </tr>
+              <tr>
+                <td>Moonlight fish</td>
+                <td>6 分钟</td>
+                <td>3 条</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          每池每轮可喂
+          <strong>1 个番茄</strong
+          >一次，让当时的<strong>剩余时间减半</strong>。不喂也能正常成熟。成熟时间按游戏时钟计算；钓鱼的咬钩与收线窗口始终按真实时间。
+        </p>
+      </section>
+      <section id="fairy">
+        <span class="number">07 / LUMI'S LITTLE WISHES</span>
+        <h2>帮仙女一个忙，收到一点魔法</h2>
+        <p>
+          Moonwater 开放约 30 个游戏秒后，Lumi
+          首次出现。点仙女或她的提示按钮查看愿望；准备好物品后交付，物品会被扣除，立刻获得金币和
+          <strong>1 星尘</strong>。
+        </p>
+        <div
+          class="table-wrap"
+          tabindex="0"
+          role="region"
+          aria-label="仙女愿望奖励表，可左右滑动"
+        >
+          <table>
+            <thead>
+              <tr>
+                <th>交付物品</th>
+                <th>金币奖励</th>
+                <th>星尘</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>4 个番茄</td>
+                <td>35</td>
+                <td>+1</td>
+              </tr>
+              <tr>
+                <td>2 条 Sunfin perch</td>
+                <td>50</td>
+                <td>+1</td>
+              </tr>
+              <tr>
+                <td>2 个罐头</td>
+                <td>30</td>
+                <td>+1</td>
+              </tr>
+              <tr>
+                <td>2 份牛奶</td>
+                <td>40</td>
+                <td>+1</td>
+              </tr>
+              <tr>
+                <td>1 条 Rosy koi</td>
+                <td>60</td>
+                <td>+1</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          第一次固定要番茄，之后随机。当前愿望不会过期；完成后约 3
+          个游戏分钟再出现下一次。累计 3
+          星尘，仙女草地会长出更多装饰花。当前星尘没有额外商店用途。
+        </p>
+      </section>
+      <section id="missions">
+        <span class="number">08 / LITTLE THINGS TO DO</span>
+        <h2>任务：完成之后，记得领取</h2>
+        <p>
+          Missions 分为 Daily、Growth 和 Brand。<strong>Ready to claim</strong>
+          表示可以领取，完成条件后还要按 Claim，奖励和升级资格才会到账。
+        </p>
+        <ul>
+          <li>
+            <strong>每日签到：</strong>10 金币。建好 Cottage
+            后开放，每个游戏日期一次，以吉隆坡午夜为界。
+          </li>
+          <li>
+            <strong>Rimba Tea 问答：</strong>10 金币，答案 Pandan leaves，解锁
+            Garden Lv.1 的建造条件。
+          </li>
+          <li>
+            <strong>Sunny Oats 问答：</strong>15 金币，Farm Lv.1 后开放，答案
+            Wholegrain oats，用于 Garden Lv.2。
+          </li>
+          <li>
+            <strong>A cracking start：</strong>累计收集 6 枚蛋，领取 20 金币。
+          </li>
+          <li>
+            <strong>Grown close to home：</strong>Farm 升 Lv.2 后，<strong
+              >再收获 6 个番茄</strong
+            >，领取 15 金币；此前收获不计入这个任务。它也是 Cottage Lv.3
+            的条件。
+          </li>
+          <li>
+            <strong>产品探索：</strong>看完 3 页 Rimba Tea 产品介绍，领取 5
+            金币。
+          </li>
+        </ul>
+        <p>
+          分享任务奖励 10 金币，推荐好友奖励 30
+          金币，购买概念任务奖励装饰花。这三项使用界面中明确标注的<strong>模拟验证</strong>，当前没有真实分享验证、邀请追踪或付款流程，均不是主线必须步骤。Spring
+          picnic 是已结束的示例活动。
+        </p>
+      </section>
+      <section id="save">
+        <span class="number">09 / SAVE & DEMO</span>
+        <h2>存档、时间和试玩方式</h2>
+        <ul>
+          <li>
+            <strong>自动存档：</strong
+            >存在当前浏览器、当前设备、当前网址中。刷新会保留进度；换手机、换浏览器或清除网站数据不会带过去。分享链接的人各自经营自己的岛。
+          </li>
+          <li>
+            <strong>离线成长：</strong
+            >普通模式下，离开后按真实经过时间继续结算。Cottage 最多累计 8
+            小时，Farm 受各级容量限制，作物和养鱼成熟后等你回来收。
+          </li>
+          <li>
+            <strong>背景音乐：</strong>点右上角的小喇叭，或在设置中开启 Music &amp; sound。
+            白天和夜晚会播放不同的背景音乐；夜晚的蟋蟀声每次随机间隔约 15–30 秒。
+            声音开关会保存，重新打开后第一次点击即可开始播放。离开页面会暂停声音。
+          </li>
+          <li>
+            <strong>动画：</strong>设置中可减少动态。减少动态时
+            Dudu 和场景动画会停下，经营仍可照常操作。
+          </li>
+          <li>
+            <strong>快速演示：</strong>Demo 可设 1×、60×、300×
+            速度，暂停游戏时钟，或推进 8
+            小时。加速影响生产与仙女等待，钓鱼仍按真实时间；日夜跟着设备时间。
+          </li>
+          <li>
+            <strong>跳过教学：</strong>会给一份一致的新手进度：Cottage
+            Lv.1、Garden Lv.1、36 金币及第一次出售标记。Farm
+            仍需自己建造，礼物不会重复发放。
+          </li>
+          <li>
+            <strong>演示预设／重新开始：</strong
+            >会在确认后替换当前存档。想让别人看完整体验，可以给他们链接从头玩；想快速展示后期，则使用
+            Demo 预设与加速。
+          </li>
+        </ul>
+        <div class="note">
+          推荐试玩路线：先亲自完成第一次番茄收获与出售，再开放
+          Farm；体验升级后，把四项建筑都升到 Lv.3，跨桥去
+          Moonwater，钓一条鱼、放养一池，再完成 Lumi 的第一个愿望。
+        </div>
+        <p class="subtle">
+          本说明对应当前试玩版本。游戏中的品牌、金币和互动活动均为演示内容。猫／狗／兔子领养属于后续规划，目前没有领养操作。
+        </p>
+        <a class="play" href="/"
+          >回到我的小岛 <span aria-hidden="true">↗</span></a
+        >
+      </section>
+    </main>
+    <footer>Questland Little Harvest · 完整玩法说明 · 更新于 2026 年 10 月 14 日</footer>
+  </body>
+</html>

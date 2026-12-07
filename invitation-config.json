@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "publicOrigin": "https://questland.ivanle-codebento.chatgpt.site",
+  "stores": {
+    "apple": "https://apps.apple.com/my/app/questland/id6838275138",
+    "google": null,
+    "huawei": null,
+    "huaweiHarmony": null,
+    "samsung": null,
+    "xiaomi": null,
+    "oppo": null,
+    "vivo": null
+  },
+  "associations": {
+    "appleAppIds": [
+      "KRS35A6QMX.com.bu.questland"
+    ],
+    "android": []
+  }
+}

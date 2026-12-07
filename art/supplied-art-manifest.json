@@ -1,0 +1,94 @@
+[
+  {
+    "source": "Wait, then collect the sprout coin-1.png",
+    "sha256": "c408376c124713f326287b946c1eaf414dcd32db150045c46465b76504596e40",
+    "destinations": [
+      "island-guide/cottage-steps-clay-v2.webp",
+      "island-guide/cottage-steps.webp"
+    ]
+  },
+  {
+    "source": "From Seed to Tomato Harvest-2.png",
+    "sha256": "81de50d0d2a1e6882a7c9268b25cda06cf6da12cd57f5bdb806afd098045dd20",
+    "destinations": [
+      "island-guide/garden-steps-clay-v2.webp",
+      "island-guide/garden-steps.webp"
+    ]
+  },
+  {
+    "source": "Hen Coop_ Wait, Then Collect One Egg-4.png",
+    "sha256": "4eb127cc6a42d68153615523b2c28e09575baae58c2b37a28371f7814e5173ab",
+    "destinations": [
+      "island-guide/farm-steps-clay-v2.webp",
+      "island-guide/farm-steps.webp"
+    ]
+  },
+  {
+    "source": "Tomato trade to gold coins-5.png",
+    "sha256": "e6a11233f964aec218bac73ddcec180cbc19fe80e716ea4baaf53d732e7a5587",
+    "destinations": [
+      "island-guide/market-steps-clay-v2.webp",
+      "island-guide/market-steps.webp"
+    ]
+  },
+  {
+    "source": "Honey Clipboard with Green Check-6.png",
+    "sha256": "1974f67a08e26854c9a32fd2ff783108059e34f5c553e9796c96c0744a15bb02",
+    "destinations": [
+      "navigation/missions-cozy-v2.webp",
+      "navigation/missions.webp"
+    ]
+  },
+  {
+    "source": "Open field guide with sprout-7.png",
+    "sha256": "e17a7d86c86b6045a665c23cfbf7c90620a1e784cef33d20ef64fb465d9f7071",
+    "destinations": [
+      "navigation/guide-cozy-v2.webp",
+      "navigation/guide.webp"
+    ]
+  },
+  {
+    "source": "Red tomato market stall icon-10.png",
+    "sha256": "27ed0220a57b4bc49ab7d05cf51c698d34fab7e90b4a84b20369e746ca870c26",
+    "destinations": [
+      "navigation/marketplace-cozy-v2.webp",
+      "navigation/marketplace.webp"
+    ]
+  },
+  {
+    "source": "Folded Island Map with Coral Pin-11.png",
+    "sha256": "40b836a125929a77e39d89bc69ad557a4313867f1843011cfaba98bf01373b36",
+    "destinations": [
+      "navigation/map-cozy-v2.webp",
+      "navigation/map.webp"
+    ]
+  },
+  {
+    "source": "Golden seedling coin icon-8.png",
+    "sha256": "8d35811013c3d136b5ec4a25db178d70cc83bd138b182a7ac8a7dac3da655016",
+    "destinations": [
+      "materials/clay-resources-v2.webp"
+    ]
+  },
+  {
+    "source": "Honey-toned sawn log bundle-3.png",
+    "sha256": "83886df5028ce0d946fe8349ac0f8df4954979bb8271cac5aa480d017b24b977",
+    "destinations": [
+      "materials/clay-resources-v2.webp"
+    ]
+  },
+  {
+    "source": "Rounded stone duo-9.png",
+    "sha256": "c6262edc930c8bfce2acd182c1697c35fe0c89e1ae48448cf5c99f10c2c75080",
+    "destinations": [
+      "materials/clay-resources-v2.webp"
+    ]
+  },
+  {
+    "source": "Stacked Slate Iron Ingots-12.png",
+    "sha256": "a7c3301d608aee037a6234430f806dac2ef57bf9f21585fa15afa7d5c3a831f0",
+    "destinations": [
+      "materials/clay-resources-v2.webp"
+    ]
+  }
+]
