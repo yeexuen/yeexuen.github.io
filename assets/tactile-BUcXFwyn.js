@@ -1,1 +1,0 @@
-import{M as n}from"./three-engine-BK8wVzZe.js";const e=new Map;function i(t,c="clay",s=!1){const a=`${t}:${s}`;return e.has(a)||e.set(a,new n({color:t,vertexColors:s,roughness:.86,metalness:0,flatShading:!1})),e.get(a)}export{i as t};
