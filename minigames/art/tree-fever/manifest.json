@@ -1,10 +1,10 @@
 {
   "symbols": ["tomato", "corn", "potato", "onion", "pumpkin", "apple", "eggs", "milk", "hen", "cow", "bee", "wild", "scatter", "drop", "egg"],
-  "loading": "loading-farm.jpg",
+  "loading": "loading-farm.webp",
   "mascot": null,
-  "logo": "logo.png",
-  "trees": ["trees/stage-0.png", "trees/stage-1.png", "trees/stage-2.png", "trees/stage-3.png", "trees/stage-3.png"],
-  "goldTree": "trees/gold.png",
-  "goldApple": "gold-apple.png",
+  "logo": "logo.webp",
+  "trees": ["trees/stage-0.webp", "trees/stage-1.webp", "trees/stage-2.webp", "trees/stage-3.webp", "trees/stage-3.webp"],
+  "goldTree": "trees/gold.webp",
+  "goldApple": "gold-apple.webp",
   "source": "Higgsfield 2026-12-17, Questland welcome-illustration style; installed by tools/restyle/hf/install.py"
 }
